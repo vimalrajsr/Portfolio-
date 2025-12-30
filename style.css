@@ -1,0 +1,124 @@
+/* General Reset & Typography */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #0f172a; /* Dark Blue-Gray */
+    color: #e2e8f0; /* Light Gray Text */
+    margin: 0;
+    padding: 0;
+}
+
+/* Container for all content */
+body > * {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header & Navigation */
+header, center:first-of-type {
+    background-color: #1e293b;
+    padding: 40px 20px;
+    border-bottom: 2px solid #38bdf8;
+}
+
+h1 {
+    color: #38bdf8; /* Accent color */
+    margin-bottom: 10px;
+}
+
+nav a {
+    color: #94a3b8;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Sections */
+section {
+    padding: 40px 20px;
+    border-bottom: 1px solid #334155;
+}
+
+hr {
+    display: none; /* We use padding and borders instead for a cleaner look */
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #1e293b;
+}
+
+table, td, th {
+    border: 1px solid #334155;
+}
+
+td {
+    padding: 12px;
+    text-align: left;
+}
+
+tr:first-child {
+    background-color: #38bdf8;
+    color: #0f172a;
+    font-weight: bold;
+}
+
+/* Skills List */
+ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+ul li {
+    background: #1e293b;
+    padding: 10px 15px;
+    border-left: 4px solid #38bdf8;
+    border-radius: 4px;
+}
+
+/* Projects */
+ol {
+    padding-left: 20px;
+}
+
+ol li {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #38bdf8;
+    margin-top: 20px;
+}
+
+a[href*="figma"], a[href*="linkedin"] {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: #38bdf8;
+    color: #0f172a;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+a:hover {
+    opacity: 0.8;
+}
+
+/* Footer */
+footer, center:last-of-type {
+    padding: 40px;
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
